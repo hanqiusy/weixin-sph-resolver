@@ -1,0 +1,27 @@
+{
+  "name": "weixin-sph-resolver",
+  "version": "0.1.0",
+  "description": "Resolve public WeChat Channels share links and verify short-lived H.264/H.265 media URLs.",
+  "author": {
+    "name": "hanqiusy",
+    "url": "https://github.com/hanqiusy"
+  },
+  "homepage": "https://github.com/hanqiusy/weixin-sph-resolver",
+  "repository": "https://github.com/hanqiusy/weixin-sph-resolver",
+  "keywords": ["wechat", "weixin", "channels", "video", "resolver"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频号链接解析",
+    "shortDescription": "解析视频号分享链接并验证短时视频直链",
+    "longDescription": "解析单个公开的微信视频号分享链接，返回作者、简介、互动数据以及短时有效的 H.264/H.265 媒体地址，并验证视频直链是否可播放。",
+    "developerName": "hanqiusy",
+    "category": "Productivity",
+    "capabilities": ["Network", "Analysis"],
+    "websiteURL": "https://github.com/hanqiusy/weixin-sph-resolver",
+    "defaultPrompt": [
+      "解析这个微信视频号分享链接并验证视频直链。",
+      "获取这个视频号链接的 H.264 地址和视频信息。",
+      "解析并分析这个视频号视频的主要内容。"
+    ]
+  }
+}

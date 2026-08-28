@@ -1,0 +1,20 @@
+{
+  "name": "weixin-sph",
+  "interface": {
+    "displayName": "Weixin Sph"
+  },
+  "plugins": [
+    {
+      "name": "weixin-sph-resolver",
+      "source": {
+        "source": "local",
+        "path": "./plugins/weixin-sph-resolver"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
