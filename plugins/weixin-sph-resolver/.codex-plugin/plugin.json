@@ -1,6 +1,6 @@
 {
   "name": "weixin-sph-resolver",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Resolve public WeChat Channels share links and verify short-lived H.264/H.265 media URLs.",
   "author": {
     "name": "hanqiusy",

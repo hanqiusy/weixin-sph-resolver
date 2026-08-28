@@ -1,7 +1,7 @@
 {
   "name": "weixin-sph",
   "interface": {
-    "displayName": "Weixin Sph"
+    "displayName": "视频号工具"
   },
   "plugins": [
     {
